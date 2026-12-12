@@ -7,7 +7,7 @@
     and high-performance applications using Go.
   </em>
 </p>
-
+ 
 <p align="center">
   Currently pursuing a Bachelor's Degree in Informatics Engineering at <strong>ITATS Surabaya</strong><br>
   Focused on Backend Development with <strong>Golang</strong><br>
@@ -168,7 +168,7 @@ Flutter-based mobile application integrated with a Go backend.
 
 ---
 
-## 💭 Developer Quote
+## Developer Quote
 
 <div align="center">
   <img
